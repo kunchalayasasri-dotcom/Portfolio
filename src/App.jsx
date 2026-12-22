@@ -6,7 +6,7 @@ const portfolio = {
   role: "Student",
   tagline: "I build clean, responsive and user-friendly web experiences at beginner level.",
   location: "India",
-  email: "kunchalayasasri@gmail.com.com",
+  email: "kunchalayasasri@gmail.com",
   github: "https://github.com/kunchalayasasri-dotcom",
   linkedin: "https://www.linkedin.com/in/yasasri-kunchala-608442384/",
   about:
